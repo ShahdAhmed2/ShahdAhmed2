@@ -25,17 +25,12 @@ Software Engineer & recent Computer and Information graduate, passionate about b
 
 ### 🚀 Featured Projects
 
+**[SmartAid (Rafeeq) – AI-Powered Accessibility & Safety Platform](https://github.com/shahdtareksalah/Rafeeq_Graduation_Project2026)**
+Graduation project: an AI-powered accessibility and safety platform for visually impaired users, built with React Native, Django REST Framework, and real-time WebSocket alerts.
+
 **[SHOP.CO – Full-Stack E-Commerce Platform](https://github.com/ShahdAhmed2/shopco-ecommerce)**
 Full-stack e-commerce app with authentication, cart, wishlist, checkout, and admin dashboard — built with React, Node.js, Express, and MongoDB.
 
 **[Pet Adoption System](https://github.com/ShahdAhmed2/mvc-pets-final)**
 Full-stack pet adoption platform with an admin dashboard, built using ASP.NET MVC and SQL Server.
 
-**SmartAid (Rafeeq) – AI-Powered Accessibility & Safety Platform**
-Graduation project: an AI-powered accessibility and safety platform for visually impaired users, built with React Native, Django REST Framework, and real-time WebSocket alerts.
-
----
-
-### 📊 GitHub Stats
-
-![Shahd's GitHub stats](https://github-readme-stats.vercel.app/api?username=ShahdAhmed2&show_icons=true&theme=default)
